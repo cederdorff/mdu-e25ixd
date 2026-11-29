@@ -2,9 +2,9 @@
 
 ## Formål
 
-I dag er der vejledning, og det er frivilligt at møde op. Jeg sidder i 3.17A/3.17B fra kl. 8.15, så kom forbi, sæt jer og arbejd, og få vejledning undervejs.
+I dag er der frivillig vejledning og julehygge i 3.17A/3.17B. Kom forbi fra kl. 8.15, sæt jer og arbejd, og få vejledning undervejs.
 
-Brug dagen på at optimere jeres projekt og forberede jer til eksamen. Og så skal der også være plads til lidt julehygge.
+Brug dagen på at optimere jeres projekt og forberede jer til eksamen.
 
 Optimér produktet ud fra fx feedback fra Pitch Day eller nye tests. Vælg få, velbegrundede optimeringer frem for mange små, og vær klar til at vise, hvad I har ændret, hvorfor, og hvad det har betydet for oplevelsen. Optimeringerne udvikles på separate branches, der **ikke** må merges ind i `main`.
 
