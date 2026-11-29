@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 350" width="880" height="350" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title>Før afleveringen brancher I ud fra main og merger tilbage i main. Efter afleveringen står main stille. I laver optimised fra main og bruger den præcis som main: branch ud fra optimised, pull request og merge tilbage i optimised.</title>
+  <defs>
+    <style>
+      .panel { fill: #f9fafb; stroke: #e5e7eb; stroke-width: 1.5; }
+      .kicker { font-size: 12px; font-weight: 700; letter-spacing: 0.06em; fill: #6b7280; }
+      .lane { fill: none; stroke: #374151; stroke-width: 8; stroke-linecap: round; }
+      .lane-frozen { fill: none; stroke: #d1d5db; stroke-width: 8; stroke-linecap: round; }
+      .branch { fill: none; stroke: #22a06b; stroke-width: 5; stroke-linecap: round; }
+      .commit { fill: #22a06b; }
+      .fork { fill: #ffffff; stroke: #374151; stroke-width: 3.5; }
+      .merge { fill: #7c5cff; }
+      .deliver { fill: #ffffff; stroke: #374151; stroke-width: 4; }
+      .pr rect { fill: #ffffff; stroke: #7c5cff; stroke-width: 2.5; }
+      .pr text { font-size: 13px; font-weight: 800; fill: #7c5cff; text-anchor: middle; }
+      .name { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 14px; font-weight: 700; fill: #0d0d0d; }
+      .name-muted { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 14px; font-weight: 700; fill: #9ca3af; }
+      .name-branch { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13px; fill: #1a7f55; }
+      .label { font-size: 12px; font-weight: 700; fill: #374151; text-anchor: middle; }
+      .note { font-size: 12px; fill: #9ca3af; font-style: italic; }
+      .q { font-size: 15px; font-weight: 700; fill: #0d0d0d; }
+      .desc { font-size: 13px; fill: #4b5563; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="880" height="350" rx="16" fill="#ffffff" stroke="#e5e5e5"/>
+
+  <!-- FØR -->
+  <rect class="panel" x="20" y="20" width="410" height="250" rx="12"/>
+  <text class="kicker" x="40" y="48">FØR AFLEVERINGEN</text>
+  <path class="lane" d="M44 220H406"/>
+  <text class="name" x="44" y="254">main</text>
+  <path class="branch" d="M100 220C100 150 120 120 165 120H315C355 120 370 150 370 220"/>
+  <text class="name-branch" x="112" y="102">feature/login-form</text>
+  <circle class="commit" cx="170" cy="120" r="8"/>
+  <circle class="commit" cx="205" cy="120" r="8"/>
+  <circle class="commit" cx="240" cy="120" r="8"/>
+  <g class="pr"><rect x="266" y="106" width="48" height="28" rx="8"/><text x="290" y="125">PR</text></g>
+  <circle class="fork" cx="100" cy="220" r="9"/>
+  <circle class="merge" cx="370" cy="220" r="11"/>
+  <text class="label" x="410" y="254" style="text-anchor:end">merge til main</text>
+
+  <!-- NU -->
+  <rect class="panel" x="450" y="20" width="410" height="250" rx="12"/>
+  <text class="kicker" x="470" y="48">EFTER AFLEVERINGEN</text>
+  <path class="lane-frozen" d="M474 86H836"/>
+  <text class="name-muted" x="474" y="74">main</text>
+  <text class="note" x="836" y="74" text-anchor="end">står stille</text>
+  <path class="lane" d="M520 86C520 170 540 220 585 220H836"/>
+  <circle class="deliver" cx="520" cy="86" r="10"/>
+  <text class="name" x="474" y="254">optimised</text>
+  <path class="branch" d="M620 220C620 175 635 155 670 155H790C820 155 830 175 830 220"/>
+  <text class="name-branch" x="630" y="134">optimise/filter</text>
+  <circle class="commit" cx="680" cy="155" r="8"/>
+  <circle class="commit" cx="712" cy="155" r="8"/>
+  <g class="pr"><rect x="738" y="141" width="48" height="28" rx="8"/><text x="762" y="160">PR</text></g>
+  <circle class="fork" cx="620" cy="220" r="9"/>
+  <circle class="merge" cx="830" cy="220" r="11"/>
+  <text class="label" x="840" y="254" style="text-anchor:end">merge til optimised</text>
+
+  <text class="q" x="20" y="306">Samme flow – ny base.</text>
+  <text class="desc" x="20" y="330" style="font-size:15px">optimised overtager den rolle, main havde. main er jeres aflevering og bliver ikke ændret.</text>
+</svg>

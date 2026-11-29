@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 470" width="880" height="470" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title>Overblik: main er afleveringen og får kun ændringer i README og ping-workflowet. optimised laves fra afleveringen. Hver optimering får sin egen korte branch fra optimised, en pull request og en merge tilbage i optimised. optimised merges aldrig ind i main.</title>
+  <defs>
+    <marker id="arrow-bad" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#c2410c"/>
+    </marker>
+    <style>
+      .lane { fill: none; stroke: #374151; stroke-width: 8; stroke-linecap: round; }
+      .lane-frozen { fill: none; stroke: #d1d5db; stroke-width: 8; stroke-linecap: round; }
+      .b1 { fill: none; stroke: #22a06b; stroke-width: 5; stroke-linecap: round; }
+      .b2 { fill: none; stroke: #0e9fb3; stroke-width: 5; stroke-linecap: round; }
+      .c1 { fill: #22a06b; } .c2 { fill: #0e9fb3; }
+      .n1 { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13px; fill: #1a7f55; }
+      .n2 { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13px; fill: #0b7d8c; }
+      .fork { fill: #ffffff; stroke: #374151; stroke-width: 3.5; }
+      .merge { fill: #7c5cff; }
+      .deliver { fill: #ffffff; stroke: #374151; stroke-width: 4; }
+      .allowed { fill: #ffffff; stroke: #9ca3af; stroke-width: 3.5; }
+      .pr rect { fill: #ffffff; stroke: #7c5cff; stroke-width: 2.5; }
+      .pr text { font-size: 13px; font-weight: 800; fill: #7c5cff; text-anchor: middle; }
+      .name { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 15px; font-weight: 700; fill: #0d0d0d; }
+      .name-muted { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 15px; font-weight: 700; fill: #9ca3af; }
+      .kicker { font-size: 12px; font-weight: 700; letter-spacing: 0.06em; fill: #6b7280; }
+      .label { font-size: 12px; font-weight: 700; fill: #374151; text-anchor: middle; }
+      .code-sm { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px; fill: #4b5563; text-anchor: middle; }
+      .bad { font-size: 13px; font-weight: 700; fill: #c2410c; }
+      .no { fill: none; stroke: #c2410c; stroke-width: 2.5; stroke-dasharray: 6 6; marker-end: url(#arrow-bad); }
+      .chip { fill: #eef7f0; stroke: #a7d7b4; stroke-width: 1.5; }
+      .chip-text { font-size: 12px; font-weight: 700; fill: #1f6b3a; }
+      .q { font-size: 15px; font-weight: 700; fill: #0d0d0d; }
+      .desc { font-size: 13px; fill: #4b5563; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="880" height="470" rx="16" fill="#ffffff" stroke="#e5e5e5"/>
+
+  <!-- main -->
+  <text class="kicker" x="30" y="44">AFLEVERET</text>
+  <text class="name-muted" x="30" y="66">main</text>
+  <path class="lane-frozen" d="M100 90H850"/>
+  <circle class="deliver" cx="150" cy="90" r="11"/>
+  <text class="label" x="150" y="66">Aflevering</text>
+
+  <circle class="allowed" cx="560" cy="90" r="9"/>
+  <text class="code-sm" x="560" y="66">README.md</text>
+  <circle class="allowed" cx="680" cy="90" r="9"/>
+  <text class="code-sm" x="680" y="66">ping.yml</text>
+  <rect class="chip" x="520" y="108" width="200" height="26" rx="13"/>
+  <text class="chip-text" x="620" y="126" text-anchor="middle">Det eneste, der må på main</text>
+
+  <!-- optimised -->
+  <text class="kicker" x="30" y="226">JERES NYE MAIN</text>
+  <text class="name" x="30" y="248">optimised</text>
+  <path class="lane" d="M150 90C150 190 180 240 240 240H850"/>
+
+  <!-- optimise/filter -->
+  <path class="b1" d="M290 240C290 310 310 340 350 340H470C500 340 510 310 510 240"/>
+  <text class="n1" x="340" y="374">optimise/filter</text>
+  <circle class="c1" cx="360" cy="340" r="8"/>
+  <circle class="c1" cx="392" cy="340" r="8"/>
+  <g class="pr"><rect x="420" y="326" width="48" height="28" rx="8"/><text x="444" y="345">PR</text></g>
+  <circle class="fork" cx="290" cy="240" r="9"/>
+  <circle class="merge" cx="510" cy="240" r="11"/>
+
+  <!-- optimise/animation -->
+  <path class="b2" d="M560 240C560 310 580 340 620 340H720C750 340 760 310 760 240"/>
+  <text class="n2" x="600" y="374">optimise/animation</text>
+  <circle class="c2" cx="630" cy="340" r="8"/>
+  <circle class="c2" cx="662" cy="340" r="8"/>
+  <g class="pr"><rect x="684" y="326" width="48" height="28" rx="8"/><text x="708" y="345">PR</text></g>
+  <circle class="fork" cx="560" cy="240" r="9"/>
+  <circle class="merge" cx="760" cy="240" r="11"/>
+
+  <text class="label" x="290" y="216">branch fra optimised</text>
+  <text class="label" x="510" y="216">merge til optimised</text>
+
+  <!-- aldrig merge -->
+  <path class="no" d="M815 228V104"/>
+  <circle cx="815" cy="166" r="13" fill="#ffffff" stroke="#c2410c" stroke-width="2.5"/>
+  <path d="M808 159L822 173M822 159L808 173" stroke="#c2410c" stroke-width="2.5" stroke-linecap="round"/>
+  <text class="bad" x="795" y="171" text-anchor="end">Aldrig merge til main</text>
+
+  <text class="q" x="30" y="420">Én optimering = én kort branch fra optimised.</text>
+  <text class="desc" x="30" y="444" style="font-size:15px">Pull request med base optimised, merge tilbage i optimised – og forfra med den næste.</text>
+</svg>
