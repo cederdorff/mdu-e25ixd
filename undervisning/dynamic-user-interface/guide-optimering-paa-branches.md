@@ -56,9 +56,13 @@ GitHub foreslår altid `main` som base. **Ret det hver gang**, før I klikker **
 
 Er der kommet noget ind i `main` ved en fejl, så sig det til os med det samme, og rør ikke mere ved `main`.
 
-## 4. Se optimeringerne online
+## 4. Vis optimeringerne
 
-Vercel deployer stadig `main` til production. `optimised` får sin egen preview-deployment med et fast branch-link:
+Det er helt fint at vise optimeringerne lokalt til eksamen. Skift til `optimised`, kør `npm run dev`, og vis dem i browseren. Det gælder fx, hvis I har bygget med React og React Router og publiceret på GitHub Pages. Her bliver kun `main` publiceret, og sådan skal det være.
+
+### Bruger I Vercel?
+
+Så får I også optimeringerne online helt automatisk. Vercel deployer stadig `main` til production, men `optimised` får sin egen preview-deployment med et fast branch-link:
 
 <img src="https://raw.githubusercontent.com/cederdorff/mdu-e25ixd/main/slides/assets/optimering-vercel-preview.webp" alt="main deployes til Vercel production, projekt.vercel.app, som viser den afleverede version. optimised deployes til et Vercel preview med fast branch-link, projekt-git-optimised-team.vercel.app, som viser den optimerede version." style="max-width: 100%; margin: 0.75rem 0;">
 
@@ -84,8 +88,9 @@ Så kan I vise præcis, hvad der er ændret siden afleveringen, og bruge jeres p
 | Pull requesten viser mange ændringer, I ikke har lavet | Base står på `main`. Skift base til `optimised`. |
 | En ny branch mangler de seneste optimeringer | Den er lavet fra `main`. Skift til `optimised`, pull, og lav branchen igen. |
 | `optimised` står ikke i branch-listen | Klik **Fetch origin**/**Fetch** først. |
-| Preview-linket kræver login | Slå **Vercel Authentication** fra under **Settings → Deployment Protection**. |
-| Preview-linket virker, men der er ingen data | Sæt environment variables til **Preview** i Vercel, og redeploy. |
+| Vercel: Preview-linket kræver login | Slå **Vercel Authentication** fra under **Settings → Deployment Protection**. |
+| Vercel: Preview-linket virker, men der er ingen data | Sæt environment variables til **Preview** i Vercel, og redeploy. |
+| GitHub Pages viser ikke optimeringerne | Det er meningen. Pages publicerer kun `main`. Vis optimeringerne lokalt fra `optimised`. |
 | Supabase er sat på pause | Ping-workflowet ligger ikke på `main`. Læg det på `main`, og klik **Resume project** i Supabase. |
 
 Er I i tvivl, så kom forbi, eller skriv på mail eller Teams.
