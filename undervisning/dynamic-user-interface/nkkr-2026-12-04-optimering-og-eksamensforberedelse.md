@@ -2,7 +2,7 @@
 
 ## Formål
 
-I dag er der frivillig vejledning og julehygge i 3.17A/3.17B. Kom forbi fra kl. 8.15, sæt jer og arbejd, og få vejledning undervejs.
+I dag er der frivillig vejledning i 3.17A/3.17B. Kom forbi fra kl. 8.15, sæt jer og arbejd, og få vejledning undervejs.
 
 Brug dagen på at optimere jeres projekt og forberede jer til eksamen.
 
@@ -22,7 +22,7 @@ Tag jeres spørgsmål med, og hav jeres live-site, repo og Figma-fil åbne, så 
 
 ## Agenda
 
-Vejledning, optimering og julehygge hele dagen. Jeg kommer rundt til grupperne, men I kan også bare fange mig.
+Vejledning og optimering hele dagen. Jeg kommer rundt til grupperne, men I kan også bare fange mig.
 
 <hr style="margin: 2rem 0;">
 
