@@ -5,6 +5,7 @@ Arbejdsmappe til evaluering af 2. og 3. semester IxD og planlægning af næste g
 | Fil | Indhold |
 | --- | --- |
 | [2-semester/oversigt.md](2-semester/oversigt.md) | Forløb, RACE-gange og materialer fra forår 2026 |
+| [2-semester/plan-2027.md](2-semester/plan-2027.md) | Udkast: temaer for RACE-gange forår 2027 |
 | [2-semester/canvas-arkiv/](2-semester/canvas-arkiv/) | RACE 1–7 og projektbeskrivelser fra Canvas som Markdown (RACE 8–11 ligger i web-app-supabase) |
 | [2-semester/feedback.md](2-semester/feedback.md) | Rå feedback (udfyldes af RACE) |
 | [3-semester/oversigt.md](3-semester/oversigt.md) | Forløb og RACE-gange fra efterår 2026 med links til repoet |
