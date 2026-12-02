@@ -2,15 +2,15 @@
 
 ## Formål
 
-I dag er der frivillig vejledning og julehygge i 3.17A/3.17B. Kom forbi fra kl. 8.15, sæt jer og arbejd, og få vejledning undervejs.
+I dag er der frivillig vejledning i 3.17A/3.17B eller online. Kom forbi fra kl. 8.15, sæt jer og arbejd, og få vejledning undervejs.
+
+**RACE er online i dag og kan fanges på Teams, Discord og mail: [race@eaaa.dk](mailto:race@eaaa.dk)**
 
 Brug dagen på at optimere jeres projekt og forberede jer til eksamen.
 
 Optimér produktet ud fra fx feedback fra Pitch Day eller nye tests. Martin har lagt [lydfiler med feedback på jeres pitches](https://eaaa.instructure.com/courses/30922/discussion_topics/176047) op. Lyt til jeres, og brug den som afsæt. Vælg få, velbegrundede optimeringer frem for mange små, og vær klar til at vise, hvad I har ændret, hvorfor, og hvad det har betydet for oplevelsen. Optimeringerne udvikles på separate branches, der **ikke** må merges ind i `main`. I laver derfor en `optimised`-branch, som I brancher ud fra og merger tilbage i, ligesom I har gjort med `main`. Se hvordan i [Guide: Optimér uden at røre `main`](https://github.com/cederdorff/mdu-e25ixd/blob/main/undervisning/dynamic-user-interface/guide-optimering-paa-branches.md).
 
 Er I i tvivl om, hvad I skal optimere, så kom og diskutér det med os.
-
-Kan I ikke komme, er I også velkomne til at skrive på mail eller Teams.
 
 <hr style="margin: 2rem 0;">
 
